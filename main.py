@@ -12,13 +12,13 @@ app = typer.Typer()
 
 def speak(history: list) -> dict:
     """
-    Connects to Ollama model, sends the conversation history, prints model response
-    and returns the model response as a dictionary.
+    Connects to Ollama model, sends the conversation history and
+    returns the model response as a dictionary.
     """
 
     response = chat(
         model = "llama3.2",
-        messages = history,       
+        messages = history,
     )
 
     response_role = response.message.role

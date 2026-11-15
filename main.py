@@ -2,7 +2,7 @@
 # TODO: Use Ollama model (DONE)
 # TODO: Make it a constant conversation where it doesn't close after each prompt (DONE)
 # TODO: Remembers conversation history within a session (DONE)
-# TODO: Make PyTest
+# TODO: Make PyTest (DONE)
 # TODO: Saves conversation history to SQLite so you can look back at past sessions
 # TODO: Basic commands: jarvis chat, jarvis history, jarvis clear
 import typer
